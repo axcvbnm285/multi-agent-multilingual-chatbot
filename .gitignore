@@ -1,0 +1,114 @@
+# =========================
+
+# Environment Variables
+
+# =========================
+
+.env
+.env.*
+*.env
+
+# =========================
+
+# Python Cache
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# =========================
+
+# Virtual Environments
+
+# =========================
+
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# =========================
+
+# Streamlit
+
+# =========================
+
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+logs/
+
+# =========================
+
+# OS Files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# IDE / Editor
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# Build / Dist
+
+# =========================
+
+build/
+dist/
+*.egg-info/
+
+# =========================
+
+# Jupyter
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# LangChain / LangGraph Artifacts
+
+# =========================
+
+langchain.db
+*.sqlite3
+vectorstore/
+faiss_index/
+
+# =========================
+
+# Temporary files
+
+# =========================
+
+*.tmp
+*.temp
+# model checkpoints
+
+wav2vec2_checkpoints/
+models/
+checkpoints/
+weights/
+*.bin
+*.pt
+*.pth

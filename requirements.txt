@@ -1,0 +1,7 @@
+faster-whisper==1.2.1
+langchain
+langchain-core
+langchain-groq
+openai-whisper
+torchaudio
+speechbrain
